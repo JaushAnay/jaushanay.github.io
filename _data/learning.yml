@@ -1,58 +1,62 @@
-# Newest first. group: certificate, course or other. url: verification link (leave "" to hide).
+# Newest first. group: certificate, course or other.
+# url: verification link in quotes, starting with https:// (leave "" to hide).
+# urls: use instead of url when one entry has several certificates (one link per line).
 - name: AI Automation Course (8 weeks)
-  group: course
   url: ""
+  group: course
   issuer: The AI Colony
   year: 2026
   learned: Hands-on workflow automation with n8n. Deployed a self-hosted n8n instance on Render, connected workflows to Google Sheets through my own Google Cloud OAuth client, and was introduced to Supabase.
 - name: Data Visualization Trainee, Early Remote Internship Certificate
-  group: certificate
   url: "https://experience.4excelerate.org/verifications/certificate/c07090a0d070d040-020b0c0d0-04030a070-1a07G7X4D-98CaF8H0ZeBb9aK6B8FeX2G2W/Anayochukwu"
+  group: certificate
   issuer: Excelerate
   year: 2026
   learned: Completed the virtual Data Analysis and Visualization internship, analysing an unstructured real-world dataset in a remote international team.
 - name: Google Data Analytics Professional Certificate
-  group: certificate
   url: ""
+  group: certificate
   issuer: Google / Coursera
   year: 2026
   learned: The full analysis process, from framing questions and cleaning data to analysis and visualisation with spreadsheets, SQL and Tableau.
 - name: Introduction to Artificial Intelligence and Large Language Models
-  group: course
   url: ""
+  group: course
   issuer: Cyberiad Labs
   year: 2026
   learned: Foundations of AI, and how large language models work and are applied.
 - name: SQL Fundamentals Skill Track
-  group: course
   url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/51797864fa066d3ce5eae87446ad865d83e04b19?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
+  group: course
   issuer: DataCamp
   year: 2026
   learned: Querying, filtering, joining and aggregating relational data in PostgreSQL.
 - name: AI Fundamentals Skill Track
-  group: course
   url: "https://www.datacamp.com/skill-verification/AIF0029934949271"
+  group: course
   issuer: DataCamp
   year: 2026
   learned: AI and generative AI concepts, large language models, prompt engineering and responsible AI.
 - name: Data Analytics Essentials
+  url: "https://www.credly.com/badges/7b2b2884-4655-4083-a097-6f1e3ae3adc0"
   group: course
-  url: "https://www.credly.com/badges/7b2b2884-4655-4083-a097-6f1e3ae3adc0/"
   issuer: Cisco Networking Academy
   year: 2025
 - name: Excel & Google Sheets Fundamentals
+  url: ""
+  urls:
+    - "https://www.datacamp.com/completed/statement-of-accomplishment/track/4bd520e89cbecc89b139b72f17efe5c9cc25e834?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
+    - "https://www.datacamp.com/completed/statement-of-accomplishment/track/676355f054d9d3168d13d54c19bfbea6a1119e58?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
   group: course
-  url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/4bd520e89cbecc89b139b72f17efe5c9cc25e834?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
-  url: "https://www.datacamp.com/completed/statement-of-accomplishment/track/676355f054d9d3168d13d54c19bfbea6a1119e58?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"
   issuer: DataCamp
   year: 2025
 - name: Data Analytics Using Excel
+  url: "https://www.linkedin.com/learning/certificates/03d252062b7ff40e019d27f8005f4ddb21b5702892eeb9d636a1c59c4f155e6e"
   group: course
-  url: "linkedin.com/learning/certificates/03d252062b7ff40e019d27f8005f4ddb21b5702892eeb9d636a1c59c4f155e6e/"
   issuer: LinkedIn Learning
   year: 2025
 - name: Content Marketing Certificate
-  group: other
   url: "https://app-eu1.hubspot.com/academy/achievements/5s9hx480/en/1/joshua-anayochukwu/content-marketing"
+  group: other
   issuer: HubSpot Academy
   year: 2025

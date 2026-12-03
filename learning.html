@@ -21,8 +21,10 @@ description: Certifications, courses and training completed by Joshua Anayochukw
           <div class="learning-meta">{% if c.year != "" %}{{ c.year }}{% endif %}</div>
           <div>
             <h3 class="learning-name">{{ c.name }}</h3>
-            <p class="muted">{{ c.issuer }}{% if c.url and c.url != "" %} · <a href="{{ c.url }}">Verify</a>{% endif %}</p>
+            <p class="muted">{{ c.issuer }}</p>
             {% if c.learned %}<p>{{ c.learned }}</p>{% endif %}
+            {% if c.url and c.url != "" %}<a class="credential" href="{{ c.url }}" target="_blank" rel="noopener">View credential</a>{% endif %}
+            {% if c.urls %}<div class="credentials">{% for u in c.urls %}<a class="credential" href="{{ u }}" target="_blank" rel="noopener">View credential {{ forloop.index }}</a>{% endfor %}</div>{% endif %}
           </div>
         </li>
         {% endfor %}
