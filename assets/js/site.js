@@ -35,3 +35,12 @@
   var known = Array.prototype.some.call(buttons, function (b) { return b.dataset.filter === start; });
   apply(known ? start : 'all');
 })();
+
+// Header: a soft edge shadow appears once the page scrolls under it.
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  function update() { header.classList.toggle('is-scrolled', window.scrollY > 4); }
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+})();

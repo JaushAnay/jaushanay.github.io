@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Kadara Pay reconciliation: ledger, settlement and bank data ingested, standardised and matched, with exceptions routed to review">
-<rect width="1600" height="900" fill="#0F0E0D"/>
-<rect width="1600" height="14" fill="#B9A0C9"/><rect x="1180" width="420" height="14" fill="#AA5500"/>
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B9A0C9"/></marker></defs>
-<text x="90" y="190" font-family="'Source Serif 4',Georgia,serif" font-size="64" font-weight="700" fill="#F1ECE4">Kadara Pay reconciliation</text>
-<text x="90" y="250" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" fill="#AAA49A">Ledger, processor and bank: proven to agree, every day</text>
-<rect x="90.0" y="330.0" width="270.0" height="56.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="110" y="367" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#F1ECE4" text-anchor="start">Ledger CSV</text>
-<rect x="90.0" y="400.0" width="270.0" height="56.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="110" y="437" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#F1ECE4" text-anchor="start">Settlement CSVs</text>
-<rect x="90.0" y="470.0" width="270.0" height="56.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="110" y="507" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#F1ECE4" text-anchor="start">Bank statements</text>
-<rect x="90.0" y="540.0" width="270.0" height="56.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="110" y="577" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#F1ECE4" text-anchor="start">Merchant registers</text>
-<text x="90" y="312" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#B9A0C9" text-anchor="start">Four sources</text>
-<path d="M366.0 463.0H412.0" stroke="#B9A0C9" stroke-width="3" marker-end="url(#a)"/>
-<rect x="420.0" y="343.0" width="245.5" height="240.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="444.0" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#F1ECE4" text-anchor="start">Ingest</text>
-<text x="444.0" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">Load each file</text>
-<text x="444.0" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">once, in one</text>
-<text x="444.0" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">transaction</text>
-<path d="M669.5 463.0H693.5" stroke="#B9A0C9" stroke-width="3" marker-end="url(#a)"/>
-<rect x="701.5" y="343.0" width="245.5" height="240.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="725.5" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#F1ECE4" text-anchor="start">Standardise</text>
-<text x="725.5" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">Cast, validate,</text>
-<text x="725.5" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">quarantine</text>
-<text x="725.5" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">bad rows</text>
-<path d="M951.0 463.0H975.0" stroke="#B9A0C9" stroke-width="3" marker-end="url(#a)"/>
-<rect x="983.0" y="343.0" width="245.5" height="240.0" rx="16" fill="#1D1A17" fill-opacity="1" stroke="#3D3832" stroke-width="2"/>
-<text x="1007.0" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#F1ECE4" text-anchor="start">Reconcile</text>
-<text x="1007.0" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">Match in passes,</text>
-<text x="1007.0" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">classify every</text>
-<text x="1007.0" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">mismatch</text>
-<path d="M1232.5 463.0H1256.5" stroke="#B9A0C9" stroke-width="3" marker-end="url(#a)"/>
-<rect x="1264.5" y="343.0" width="245.5" height="240.0" rx="16" fill="#B9A0C9" fill-opacity="0.16" stroke="#B9A0C9" stroke-width="3"/>
-<text x="1288.5" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#B9A0C9" text-anchor="start">Review</text>
-<text x="1288.5" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">Only true</text>
-<text x="1288.5" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">exceptions, with</text>
-<text x="1288.5" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#AAA49A" text-anchor="start">an audit trail</text>
-<text x="90" y="760" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="26" font-weight="400" fill="#AAA49A" text-anchor="start">Great Expectations data contracts, merchant de-duplication, and an answer key that measures every result.</text>
+<rect width="1600" height="900" fill="#F3F1EA"/>
+<rect width="1600" height="14" fill="#7B4A8E"/><rect x="1180" width="420" height="14" fill="#003332"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7B4A8E"/></marker></defs>
+<text x="90" y="190" font-family="'Source Serif 4',Georgia,serif" font-size="64" font-weight="700" fill="#252217">Kadara Pay reconciliation</text>
+<text x="90" y="250" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" fill="#595549">Ledger, processor and bank: proven to agree, every day</text>
+<rect x="90.0" y="330.0" width="270.0" height="56.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="110" y="367" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#252217" text-anchor="start">Ledger CSV</text>
+<rect x="90.0" y="400.0" width="270.0" height="56.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="110" y="437" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#252217" text-anchor="start">Settlement CSVs</text>
+<rect x="90.0" y="470.0" width="270.0" height="56.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="110" y="507" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#252217" text-anchor="start">Bank statements</text>
+<rect x="90.0" y="540.0" width="270.0" height="56.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="110" y="577" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="23" font-weight="600" fill="#252217" text-anchor="start">Merchant registers</text>
+<text x="90" y="312" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#7B4A8E" text-anchor="start">Four sources</text>
+<path d="M366.0 463.0H412.0" stroke="#7B4A8E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="420.0" y="343.0" width="245.5" height="240.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="444.0" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#252217" text-anchor="start">Ingest</text>
+<text x="444.0" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">Load each file</text>
+<text x="444.0" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">once, in one</text>
+<text x="444.0" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">transaction</text>
+<path d="M669.5 463.0H693.5" stroke="#7B4A8E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="701.5" y="343.0" width="245.5" height="240.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="725.5" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#252217" text-anchor="start">Standardise</text>
+<text x="725.5" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">Cast, validate,</text>
+<text x="725.5" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">quarantine</text>
+<text x="725.5" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">bad rows</text>
+<path d="M951.0 463.0H975.0" stroke="#7B4A8E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="983.0" y="343.0" width="245.5" height="240.0" rx="16" fill="#FFFFFF" fill-opacity="1" stroke="#D7D4C9" stroke-width="2"/>
+<text x="1007.0" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#252217" text-anchor="start">Reconcile</text>
+<text x="1007.0" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">Match in passes,</text>
+<text x="1007.0" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">classify every</text>
+<text x="1007.0" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">mismatch</text>
+<path d="M1232.5 463.0H1256.5" stroke="#7B4A8E" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1264.5" y="343.0" width="245.5" height="240.0" rx="16" fill="#7B4A8E" fill-opacity="0.16" stroke="#7B4A8E" stroke-width="3"/>
+<text x="1288.5" y="399.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#7B4A8E" text-anchor="start">Review</text>
+<text x="1288.5" y="445.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">Only true</text>
+<text x="1288.5" y="477.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">exceptions, with</text>
+<text x="1288.5" y="509.0" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="400" fill="#595549" text-anchor="start">an audit trail</text>
+<text x="90" y="760" font-family="'Public Sans','Segoe UI',Arial,sans-serif" font-size="26" font-weight="400" fill="#595549" text-anchor="start">Great Expectations data contracts, merchant de-duplication, and an answer key that measures every result.</text>
 </svg>
